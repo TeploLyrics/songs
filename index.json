@@ -1,0 +1,584 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "919b2fde-5d14-4e50-9b2e-dd48d028271f",
+      "type": "file",
+      "name": "Ветер перемен.md",
+      "path": "songs/919b2fde-5d14-4e50-9b2e-dd48d028271f-text.md",
+      "order": 0,
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 0
+      }
+    },
+    {
+      "id": "b3f288c2-60ed-4786-9946-7f0a7a7dc159",
+      "type": "folder",
+      "name": "Хор в Тепле 26.12.2026",
+      "parentId": null,
+      "order": 0
+    },
+    {
+      "id": "cd4ef1e1-4caf-4d70-898f-9a6d99c18b04",
+      "type": "file",
+      "name": "Луч солнца золотого.md",
+      "path": "songs/cd4ef1e1-4caf-4d70-898f-9a6d99c18b04-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 1
+      },
+      "order": 1
+    },
+    {
+      "id": "bd26f0f1-892a-4a77-9f89-c149094fdf13",
+      "type": "file",
+      "name": "Последняя поэма.md",
+      "path": "songs/bd26f0f1-892a-4a77-9f89-c149094fdf13-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 2
+      },
+      "order": 2
+    },
+    {
+      "id": "3558ac3a-7513-4074-bf5e-52efeece77d2",
+      "type": "file",
+      "name": "Если у вас нету тёти.md",
+      "path": "songs/3558ac3a-7513-4074-bf5e-52efeece77d2-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 3
+      },
+      "order": 3
+    },
+    {
+      "id": "9db563bd-1e43-4011-8465-6b2adb20e3bc",
+      "type": "file",
+      "name": "Город влюблённых.md",
+      "path": "songs/9db563bd-1e43-4011-8465-6b2adb20e3bc-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 4
+      },
+      "order": 4
+    },
+    {
+      "id": "2306f847-c244-4473-ab8f-3d97e64aae07",
+      "type": "file",
+      "name": "Ты неси меня, река.md",
+      "path": "songs/2306f847-c244-4473-ab8f-3d97e64aae07-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 5
+      },
+      "order": 5
+    },
+    {
+      "id": "f74293fe-c580-44bd-8d1c-8c650c1406ad",
+      "type": "file",
+      "name": "Любэ - Берёзы.md",
+      "path": "songs/f74293fe-c580-44bd-8d1c-8c650c1406ad--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 6
+      },
+      "order": 6
+    },
+    {
+      "id": "2ae4cfaf-a094-4d1e-b62e-5c5e70de2b67",
+      "type": "file",
+      "name": "Любэ - Конь.md",
+      "path": "songs/2ae4cfaf-a094-4d1e-b62e-5c5e70de2b67--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 7
+      },
+      "order": 7
+    },
+    {
+      "id": "f185bc7f-4aac-4792-b697-71ef1a879bba",
+      "type": "file",
+      "name": "Ария - Потерянный рай.md",
+      "path": "songs/f185bc7f-4aac-4792-b697-71ef1a879bba--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 8
+      },
+      "order": 8
+    },
+    {
+      "id": "6f9740f1-9a7a-4bda-849c-dfc81335bcfb",
+      "type": "file",
+      "name": "Ария - Беспечный ангел.md",
+      "path": "songs/6f9740f1-9a7a-4bda-849c-dfc81335bcfb--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 9
+      },
+      "order": 9
+    },
+    {
+      "id": "700b3053-b69f-4989-a653-89a76815e40d",
+      "type": "file",
+      "name": "Кино - Кукушка.md",
+      "path": "songs/700b3053-b69f-4989-a653-89a76815e40d--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 10
+      },
+      "order": 10
+    },
+    {
+      "id": "a0769de5-8d09-4640-80a9-434bf8386330",
+      "type": "file",
+      "name": "Кино - Алюминиевые огурцы.md",
+      "path": "songs/a0769de5-8d09-4640-80a9-434bf8386330--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 11
+      },
+      "order": 11
+    },
+    {
+      "id": "ffa15454-c37b-48b8-8fd8-a64bd838ac32",
+      "type": "file",
+      "name": "Кино - Видели ночь.md",
+      "path": "songs/ffa15454-c37b-48b8-8fd8-a64bd838ac32--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 12
+      },
+      "order": 12
+    },
+    {
+      "id": "2e49c10e-83cf-4133-93ca-b0cdc8dea1ab",
+      "type": "file",
+      "name": "Nautilus Pompilius - Дыхание.md",
+      "path": "songs/2e49c10e-83cf-4133-93ca-b0cdc8dea1ab-Nautilus-Pompilius--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 13
+      },
+      "order": 13
+    },
+    {
+      "id": "632a171d-dd89-45cb-b080-22eb661bbb88",
+      "type": "file",
+      "name": "Кино - Малыш.md",
+      "path": "songs/632a171d-dd89-45cb-b080-22eb661bbb88--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 14
+      },
+      "order": 14
+    },
+    {
+      "id": "bf709d5d-5a45-4533-8be7-c1f5a5839662",
+      "type": "file",
+      "name": "Чиж и Ко - О любви.md",
+      "path": "songs/bf709d5d-5a45-4533-8be7-c1f5a5839662--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 15
+      },
+      "order": 15
+    },
+    {
+      "id": "71e79e7c-d495-434b-8361-0fd6a7f42122",
+      "type": "file",
+      "name": "Кипелов - Я свободен.md",
+      "path": "songs/71e79e7c-d495-434b-8361-0fd6a7f42122--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 16
+      },
+      "order": 16
+    },
+    {
+      "id": "35015bf9-5d45-4792-b287-fce8f29a3d19",
+      "type": "file",
+      "name": "The Cranberries - Zombie.md",
+      "path": "songs/35015bf9-5d45-4792-b287-fce8f29a3d19-The-Cranberries---Zombie.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 17
+      },
+      "order": 17
+    },
+    {
+      "id": "51697ae1-8663-4a4a-974d-14733e339926",
+      "type": "file",
+      "name": "Золотое Кольцо -  Широка река.md",
+      "path": "songs/51697ae1-8663-4a4a-974d-14733e339926--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 18
+      },
+      "order": 18
+    },
+    {
+      "id": "ba93fd68-d571-4cec-a5e0-b3f6d6b3e36a",
+      "type": "file",
+      "name": "Bon Jovi - It's My Life.md",
+      "path": "songs/ba93fd68-d571-4cec-a5e0-b3f6d6b3e36a-Bon-Jovi---It-s-My-Life.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 19
+      },
+      "order": 19
+    },
+    {
+      "id": "0fe78e79-40b9-4c0e-b973-5e90a43e0078",
+      "type": "file",
+      "name": "Татьяна Буланова - Ясный мой свет.md",
+      "path": "songs/0fe78e79-40b9-4c0e-b973-5e90a43e0078--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 20
+      },
+      "order": 20
+    },
+    {
+      "id": "3af76c97-a87e-4d79-a302-5cfec99ad95c",
+      "type": "file",
+      "name": "МакSим - Знаешь ли ты.md",
+      "path": "songs/3af76c97-a87e-4d79-a302-5cfec99ad95c-S--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 21
+      },
+      "order": 21
+    },
+    {
+      "id": "095d30cd-5564-415f-9dff-b497e7031e29",
+      "type": "file",
+      "name": "КиШ - Кукла колдуна.md",
+      "path": "songs/095d30cd-5564-415f-9dff-b497e7031e29--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 22
+      },
+      "order": 22
+    },
+    {
+      "id": "22f56145-ed87-4c29-8051-667b480d749d",
+      "type": "file",
+      "name": "Савичева - Если в сердце живет любовь.md",
+      "path": "songs/22f56145-ed87-4c29-8051-667b480d749d--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 23
+      },
+      "order": 23
+    },
+    {
+      "id": "807fdba9-cf73-4e6b-b0ac-94f97bf541e3",
+      "type": "file",
+      "name": "Браво - Как жаль.md",
+      "path": "songs/807fdba9-cf73-4e6b-b0ac-94f97bf541e3--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 24
+      },
+      "order": 24
+    },
+    {
+      "id": "7f43e630-707b-4fbd-be98-bbf3abb3b040",
+      "type": "file",
+      "name": "Муслим Магомаев - Лучший город Земли.md",
+      "path": "songs/7f43e630-707b-4fbd-be98-bbf3abb3b040--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 25
+      },
+      "order": 25
+    },
+    {
+      "id": "65e169c7-1964-40a4-bf73-a5952895d80f",
+      "type": "file",
+      "name": "Ночные Снайперы - Катастрофически.md",
+      "path": "songs/65e169c7-1964-40a4-bf73-a5952895d80f--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 26
+      },
+      "order": 26
+    },
+    {
+      "id": "a7a9f65e-d63b-4c76-934f-bd801ed6770c",
+      "type": "file",
+      "name": "Танцы Минус - Половинка.md",
+      "path": "songs/a7a9f65e-d63b-4c76-934f-bd801ed6770c--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 27
+      },
+      "order": 27
+    },
+    {
+      "id": "edef9679-bd45-412a-9255-9ca6893ae732",
+      "type": "file",
+      "name": "Жуки - Батарейка.md",
+      "path": "songs/edef9679-bd45-412a-9255-9ca6893ae732--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 28
+      },
+      "order": 28
+    },
+    {
+      "id": "7bd7968f-7125-4e33-9851-2e3678b23cd4",
+      "type": "file",
+      "name": "Scorpions - Wind of Change.md",
+      "path": "songs/7bd7968f-7125-4e33-9851-2e3678b23cd4-Scorpions---Wind-of-Change.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 29
+      },
+      "order": 29
+    },
+    {
+      "id": "ce9f5509-86ee-468b-950b-096f53b9d48a",
+      "type": "file",
+      "name": "Руки Ввех - Чужие губы.md",
+      "path": "songs/ce9f5509-86ee-468b-950b-096f53b9d48a--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 30
+      },
+      "order": 30
+    },
+    {
+      "id": "9e38b888-0fc0-4ab9-8d54-ea8e5e25a491",
+      "type": "file",
+      "name": "Hi-Fi - Не дано.md",
+      "path": "songs/9e38b888-0fc0-4ab9-8d54-ea8e5e25a491-Hi-Fi--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 31
+      },
+      "order": 31
+    },
+    {
+      "id": "efc623d9-50ff-4a0e-a718-94a178ed6b2e",
+      "type": "file",
+      "name": "Пелагея - Ой, да не вечер.md",
+      "path": "songs/efc623d9-50ff-4a0e-a718-94a178ed6b2e--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 32
+      },
+      "order": 32
+    },
+    {
+      "id": "ba086fda-fd09-4d97-97c4-89daed3276fd",
+      "type": "file",
+      "name": "ABBA - Mamma Mia.md",
+      "path": "songs/ba086fda-fd09-4d97-97c4-89daed3276fd-ABBA---Mamma-Mia.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 33
+      },
+      "order": 33
+    },
+    {
+      "id": "3c82f650-a10f-4ae7-aed2-5adbecf7b24c",
+      "type": "file",
+      "name": "Браво - Вася.md",
+      "path": "songs/3c82f650-a10f-4ae7-aed2-5adbecf7b24c--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 34
+      },
+      "order": 34
+    },
+    {
+      "id": "709231b4-5a46-4bc3-a1f4-5636711fd892",
+      "type": "file",
+      "name": "Мурат Насыров - Я - это ты.md",
+      "path": "songs/709231b4-5a46-4bc3-a1f4-5636711fd892----.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 35
+      },
+      "order": 35
+    },
+    {
+      "id": "ecfa82e0-91b3-404d-8961-4c04bfe87ec9",
+      "type": "file",
+      "name": "Мурат Насыров - Кто-то простит.md",
+      "path": "songs/ecfa82e0-91b3-404d-8961-4c04bfe87ec9----.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 36
+      },
+      "order": 36
+    },
+    {
+      "id": "7e0c515d-f38b-4686-bbbd-9bf9e5fa7f2a",
+      "type": "file",
+      "name": "Леонид Агутин - На Сиреневой Луне.md",
+      "path": "songs/7e0c515d-f38b-4686-bbbd-9bf9e5fa7f2a--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 37
+      },
+      "order": 37
+    },
+    {
+      "id": "77d9a4e9-c91a-4741-917a-dcee9e64cca0",
+      "type": "file",
+      "name": "Песня про снежинку.md",
+      "path": "songs/77d9a4e9-c91a-4741-917a-dcee9e64cca0-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 38
+      },
+      "order": 38
+    },
+    {
+      "id": "22743ae1-caaf-48bb-8f3b-b3f6a27193f0",
+      "type": "file",
+      "name": "Wham - Last Christmas.md",
+      "path": "songs/22743ae1-caaf-48bb-8f3b-b3f6a27193f0-Wham---Last-Christmas.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 39
+      },
+      "order": 39
+    },
+    {
+      "id": "869b9869-1ca0-400f-9a5d-18c45dd0af70",
+      "type": "file",
+      "name": "Алсу - Зимний сон.md",
+      "path": "songs/869b9869-1ca0-400f-9a5d-18c45dd0af70--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 40
+      },
+      "order": 40
+    },
+    {
+      "id": "f7390e4e-3559-4280-8c53-445f7a8b7eb3",
+      "type": "file",
+      "name": "Майя Кристалинская - А снег идёт.md",
+      "path": "songs/f7390e4e-3559-4280-8c53-445f7a8b7eb3--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 41
+      },
+      "order": 41
+    },
+    {
+      "id": "4812d9da-4063-4089-9f81-c985a0b6b0ba",
+      "type": "file",
+      "name": "Нина Бродская - Звенит январская вьюга.md",
+      "path": "songs/4812d9da-4063-4089-9f81-c985a0b6b0ba--.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 42
+      },
+      "order": 42
+    },
+    {
+      "id": "9dddd839-e44d-424d-8828-f097574dc896",
+      "type": "file",
+      "name": "Аллилуйя.md",
+      "path": "songs/9dddd839-e44d-424d-8828-f097574dc896-text.md",
+      "folderIds": [
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159"
+      ],
+      "folderOrders": {
+        "b3f288c2-60ed-4786-9946-7f0a7a7dc159": 43
+      },
+      "order": 43
+    }
+  ]
+}

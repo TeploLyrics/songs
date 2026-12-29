@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#E8F7F8" />
+    <title>Редактор · Тексты песен</title>
+    <link rel="stylesheet" href="../styles.css?v=20261229-search-clear" />
+    <script type="module" src="../app.js?v=20261229-folder"></script>
+  </head>
+  <body data-editor="true">
+    <header class="site-header">
+      <div class="topbar wrap">
+        <button id="home-button" class="brand" type="button" aria-label="На главную"><img src="../assets/logo.png?v=5" alt="" width="44" height="44" /></button>
+        <nav id="breadcrumb" class="breadcrumb" aria-label="Навигация"></nav>
+        <div class="topbar-actions"><span id="mode-badge" class="mode-badge" hidden>Редактор</span></div>
+      </div>
+      <div id="search-strip" class="search-strip"><div class="wrap search-inner">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск" autocomplete="off" /><kbd>⌘ K</kbd></label>
+        <div id="sort-container" class="sort-container" hidden></div>
+      </div></div>
+    </header>
+
+    <main class="wrap main-content">
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section id="admin-actions" class="admin-actions" aria-label="Действия редактора" hidden>
+        <div class="admin-controls">
+          <button id="new-folder" class="secondary-button" type="button" hidden>＋ Новая папка</button>
+          <button id="new-text" class="secondary-button" type="button" hidden>＋ Создать текст</button>
+          <button id="add-from-library" class="secondary-button" type="button" hidden>＋ Добавить из библиотеки</button>
+          <button id="add-files" class="secondary-button" type="button" hidden>↑ Загрузить файл</button>
+          <button id="edit-text" class="secondary-button" type="button" disabled>✎ Редактировать</button>
+          <button id="add-to-folder" class="secondary-button" type="button" hidden>＋ Добавить в папку</button>
+          <input id="file-input" type="file" accept=".pdf,.txt,.md,application/pdf,text/plain,text/markdown" multiple hidden />
+        </div>
+        <div class="admin-status"><span id="draft-count"></span><button id="admin-button" type="button">Подключить GitHub</button></div>
+      </section>
+      <div id="content" class="content"></div>
+    </main>
+
+    <dialog id="login-dialog" class="dialog">
+      <form id="login-form" method="dialog">
+        <div class="dialog-head"><div><span class="eyebrow">GITHUB</span><h2>Подключить редактор</h2></div><button id="close-dialog" class="icon-button" type="button" aria-label="Закрыть">×</button></div>
+        <p>Для записи файлов нужен токен GitHub с правом <strong>Contents: Read and write</strong> для этого репозитория. Токен хранится только до закрытия вкладки.</p>
+        <label>Владелец репозитория<input id="repo-owner" required autocomplete="off" spellcheck="false" /></label>
+        <label>Имя репозитория<input id="repo-name" required autocomplete="off" spellcheck="false" /></label>
+        <label>Токен GitHub<input id="repo-token" type="password" required autocomplete="off" spellcheck="false" /></label>
+        <p id="login-error" class="form-error" role="alert" hidden></p>
+        <button id="connect-button" class="primary-button" type="submit">Подключить</button>
+      </form>
+    </dialog>
+
+    <dialog id="folder-dialog" class="dialog small-dialog">
+      <form id="folder-form" method="dialog">
+        <div class="dialog-head"><div><span class="eyebrow">БИБЛИОТЕКА</span><h2>Новая папка</h2></div><button id="close-folder-dialog" class="icon-button" type="button" aria-label="Закрыть">×</button></div>
+        <label>Название<input id="folder-name" required maxlength="100" autocomplete="off" /></label>
+        <p class="small-note">Папка появится рядом с «Все песни».</p>
+        <button class="primary-button" type="submit">Создать папку</button>
+      </form>
+    </dialog>
+
+    <dialog id="folder-choice-dialog" class="dialog small-dialog">
+      <form id="folder-choice-form" method="dialog">
+        <div class="dialog-head"><div><span class="eyebrow">ПЕСНЯ</span><h2>Добавить в папку</h2></div><button id="close-folder-choice" class="icon-button" type="button" aria-label="Закрыть">×</button></div>
+        <p id="folder-choice-name" class="folder-choice-name"></p>
+        <div id="folder-choice-list" class="folder-choice-list" role="group" aria-label="Папки"></div>
+        <p class="small-note">Можно выбрать несколько папок. В «Все песни» песня останется всегда.</p>
+        <button class="primary-button" type="submit">Сохранить папки</button>
+      </form>
+    </dialog>
+
+    <dialog id="library-choice-dialog" class="dialog small-dialog">
+      <form id="library-choice-form" method="dialog">
+        <div class="dialog-head"><div><span class="eyebrow">ПАПКА</span><h2>Добавить из библиотеки</h2></div><button id="close-library-choice" class="icon-button" type="button" aria-label="Закрыть">×</button></div>
+        <label>Поиск по названию<input id="library-choice-search" type="search" placeholder="Поиск" autocomplete="off" /></label>
+        <div id="library-choice-list" class="library-choice-list" role="group" aria-label="Песни из библиотеки"></div>
+        <p id="library-choice-empty" class="small-note" hidden>Песни не найдены.</p>
+        <button id="library-choice-submit" class="primary-button" type="submit" disabled>Добавить песни</button>
+      </form>
+    </dialog>
+
+    <dialog id="text-dialog" class="dialog text-dialog">
+      <form id="text-form" method="dialog">
+        <div class="dialog-head"><div><span class="eyebrow">ТЕКСТ ПЕСНИ</span><h2 id="text-dialog-title">Новый текст</h2></div><button id="close-text-dialog" class="icon-button" type="button" aria-label="Закрыть">×</button></div>
+        <div class="text-fields">
+          <label>Название<input id="text-name" required maxlength="150" autocomplete="off" placeholder="Название песни" /></label>
+          <label>Формат<select id="text-format"><option value="md">Markdown (.md)</option><option value="txt">Обычный текст (.txt)</option></select></label>
+        </div>
+        <div class="text-tabs" role="group" aria-label="Вид текста"><button id="text-tab-write" class="active" type="button" aria-pressed="true">Редактор</button><button id="text-tab-preview" type="button" aria-pressed="false">Предпросмотр</button></div>
+        <textarea id="text-content" rows="16" spellcheck="true" placeholder="Введите текст песни…"></textarea>
+        <div id="text-preview" class="text-preview" hidden></div>
+        <p id="text-error" class="form-error" role="alert" hidden></p>
+        <button id="text-submit" class="primary-button" type="submit">Добавить текст</button>
+      </form>
+    </dialog>
+  </body>
+</html>
