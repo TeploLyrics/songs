@@ -116,6 +116,13 @@
 .card-open:focus-visible,.breadcrumb button:focus-visible,.sort-switch button:focus-visible,.admin-actions button:focus-visible,.brand:focus-visible{outline:2px solid #5e261a;outline-offset:2px}
 .document{position:relative}
 .document-loading{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff;color:#5e261a;font-size:13px}
+.viewer{padding-bottom:76px}
+.song-navigation{position:fixed;right:max(24px,calc((100vw - 1120px)/2));bottom:24px;z-index:10;display:flex;gap:4px;padding:5px;border:1px solid #b1e6e8;border-radius:999px;background:#fcfff7;box-shadow:0 6px 24px #5e261a24}
+.song-navigation button{width:42px;height:42px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:#5e261a;font-size:23px;line-height:1}
+.song-navigation button:hover:not(:disabled){background:#e8f7f8}
+.song-navigation button:focus-visible{outline:2px solid #5e261a;outline-offset:2px}
+.song-navigation button:disabled{opacity:.35}
+@media(max-width:700px){.song-navigation{right:16px;bottom:16px}}
 @media(max-width:700px){
   .search-inner{flex-wrap:nowrap;gap:8px;padding-block:6px}
   .search-box{flex:1 1 0;width:auto;min-width:0;max-width:none;padding-inline:10px}

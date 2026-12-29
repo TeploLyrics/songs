@@ -58,14 +58,15 @@ function setNotice(message, error = false) {
     noticeTimer = setTimeout(() => { if (ui.notice.textContent === message) setNotice(''); }, 5000);
   }
 }
-function markChanged() { state.changed = true; state.editMode = true; state.sortMode = 'order'; render(); }
+function markChanged() { state.changed = true; state.editMode = true; state.sortMode = 'order'; syncLocation(true); render(); }
 function rememberOriginalFiles() { state.originalPaths = new Set(state.items.filter((item) => item.type === 'file').map((item) => item.path)); }
 function folderName(id) { return id && itemById(id)?.name || 'Все песни'; }
 
 function navigationUrl() {
   const url = new URL(location.href);
-  url.searchParams.delete('folder'); url.searchParams.delete('song'); url.searchParams.delete('q');
+  url.searchParams.delete('folder'); url.searchParams.delete('song'); url.searchParams.delete('q'); url.searchParams.delete('sort');
   if (state.folderId) url.searchParams.set('folder', state.folderId);
+  if (state.sortMode === 'alpha') url.searchParams.set('sort', 'alpha');
   if (state.query) url.searchParams.set('q', state.query);
   else if (state.fileId) url.searchParams.set('song', state.fileId);
   return url;
@@ -77,6 +78,7 @@ function syncLocation(replace = false) {
 function restoreLocation() {
   const params = new URL(location.href).searchParams;
   const query = params.get('q')?.trim() || '';
+  state.sortMode = params.get('sort') === 'alpha' ? 'alpha' : 'order';
   const requestedFolder = params.get('folder');
   const folderId = requestedFolder === 'all' || itemById(requestedFolder)?.type === 'folder' ? requestedFolder : null;
   const requestedSong = itemById(params.get('song'));
@@ -356,7 +358,7 @@ function renderSortControl() {
     button.append(node('span', 'sort-label-full', label), node('span', 'sort-label-mobile', mode === 'order' ? 'Порядок' : 'А–Я'));
     button.type = 'button'; button.setAttribute('aria-pressed', String(state.sortMode === mode));
     button.setAttribute('aria-label', label);
-    button.onclick = () => { state.sortMode = mode; render(); };
+    button.onclick = () => { state.sortMode = mode; syncLocation(true); render(); };
     switcher.append(button);
   }
   container.append(switcher);
@@ -467,6 +469,20 @@ async function renderFile() {
   const id = item.id, url = fileUrl(item), type = fileType(item.name);
   const viewer = node('div', 'viewer');
   const documentView = node('div', 'document'); viewer.append(documentView); ui.content.append(viewer);
+  const ordered = displayedItems(), position = ordered.findIndex((song) => song.id === id);
+  if (position >= 0 && ordered.length > 1) {
+    const navigation = node('nav', 'song-navigation');
+    navigation.setAttribute('aria-label', 'Переключение между песнями');
+    for (const [step, symbol, label] of [[-1, '<', 'Предыдущая песня'], [1, '>', 'Следующая песня']]) {
+      const neighbor = ordered[position + step];
+      const button = node('button', '', symbol); button.type = 'button'; button.disabled = !neighbor;
+      button.title = neighbor ? `${label}: ${neighbor.name}` : step < 0 ? 'Это первая песня' : 'Это последняя песня';
+      button.setAttribute('aria-label', button.title);
+      if (neighbor) button.onclick = () => { openFile(neighbor.id); window.scrollTo(0, 0); };
+      navigation.append(button);
+    }
+    viewer.append(navigation);
+  }
   const loading = node('div', 'document-loading'); loading.setAttribute('role', 'status');
   loading.append(node('span', '', 'Загрузка файла…'));
   documentView.append(loading);
@@ -673,7 +689,7 @@ $('#add-from-library').onclick = openLibraryChoice;
 $('#add-files').onclick = () => $('#file-input').click();
 $('#edit-text').onclick = async () => {
   if (state.fileId) { openTextEditor(state.fileId); return; }
-  if (!state.editMode) { state.editMode = true; state.sortMode = 'order'; render(); return; }
+  if (!state.editMode) { state.editMode = true; state.sortMode = 'order'; syncLocation(true); render(); return; }
   if (!state.changed) { state.editMode = false; render(); return; }
   await save();
 };
