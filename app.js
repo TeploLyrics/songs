@@ -473,6 +473,7 @@ async function renderFile() {
   if (position >= 0 && ordered.length > 1) {
     const navigation = node('nav', 'song-navigation');
     navigation.setAttribute('aria-label', 'Переключение между песнями');
+    const controls = node('div', 'song-navigation-controls');
     for (const [step, path, label] of [[-1, 'M15 18l-6-6 6-6', 'Предыдущая песня'], [1, 'M9 18l6-6-6-6', 'Следующая песня']]) {
       const neighbor = ordered[position + step];
       const button = node('button'); button.type = 'button'; button.disabled = !neighbor;
@@ -480,8 +481,9 @@ async function renderFile() {
       button.title = neighbor ? `${label}: ${neighbor.name}` : step < 0 ? 'Это первая песня' : 'Это последняя песня';
       button.setAttribute('aria-label', button.title);
       if (neighbor) button.onclick = () => { openFile(neighbor.id); window.scrollTo(0, 0); };
-      navigation.append(button);
+      controls.append(button);
     }
+    navigation.append(controls);
     viewer.prepend(navigation);
   }
   const loading = node('div', 'document-loading'); loading.setAttribute('role', 'status');
