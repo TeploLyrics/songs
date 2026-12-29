@@ -117,7 +117,7 @@
 .document{position:relative}
 .document-loading{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff;color:#5e261a;font-size:13px}
 .song-navigation{position:sticky;top:12px;z-index:10;display:flex;justify-content:flex-end;height:0;pointer-events:none}
-.song-navigation-controls{display:flex;gap:4px;width:max-content;height:max-content;padding:5px;border:1px solid #b1e6e8;border-radius:999px;background:rgb(252 255 247 / .72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 24px #5e261a24;pointer-events:auto}
+.song-navigation-controls{display:flex;gap:4px;width:max-content;height:max-content;padding:5px;border:1px solid #b1e6e8;border-radius:999px;background:rgb(252 255 247 / .1);box-shadow:0 6px 24px #5e261a24;pointer-events:auto}
 .song-navigation button{width:42px;height:42px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:#5e261a}
 .song-navigation button svg{width:22px;height:22px}
 .song-navigation button:hover:not(:disabled){background:#e8f7f8}
